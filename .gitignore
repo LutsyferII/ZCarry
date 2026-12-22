@@ -26,3 +26,6 @@ nul
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Generated contact sheet (dev artifact)
+assets/img/all.png
