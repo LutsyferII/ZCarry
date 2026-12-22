@@ -1,0 +1,28 @@
+# Build outputs
+/dist/
+/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# .NET
+tools/**/bin/
+tools/**/obj/
+.vs/
+*.user
+
+# Proprietary Granny 3D runtime (not redistributable, see THIRD_PARTY.md)
+tools/Gr2Tool/lib/granny2.dll
+
+# Backups / temp / logs
+*.bak
+*.bak_*
+*.tmp
+*.log
+nul
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

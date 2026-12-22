@@ -1,0 +1,23 @@
+ZCarry art assets
+=================
+
+Copyright (c) 2026 Zarj (LutsyferII)
+
+The following files and directories are licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
+
+  - assets/                        (source models, textures, icons)
+  - Generated/                     (built GR2 models and DDS textures)
+  - Mods/ZCarry/GUI/Assets/        (tooltip icons)
+  - any other image, model or texture files in this repository
+
+You are free to share and adapt these assets for non-commercial purposes,
+provided you give appropriate credit to the author and link to the license.
+You may not use them for commercial purposes.
+
+The source code (tools/, Lua scripts, configuration files, C# tools) is
+licensed under the MIT License — see LICENSE.
+
+Third-party components are listed in THIRD_PARTY.md; Baldur's Gate 3 and its
+vanilla assets are (c) Larian Studios and are not part of this license.

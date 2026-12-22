@@ -1,0 +1,19 @@
+* text=auto
+
+*.png binary
+*.jpg binary
+*.dds binary
+*.gr2 binary
+*.glb binary
+*.pak binary
+*.dll binary
+*.loca binary
+*.lsf binary
+*.exe binary
+
+*.dae text
+*.lua text eol=lf
+*.py text eol=lf
+*.cs text eol=lf
+*.tsv text eol=lf
+*.md text eol=lf

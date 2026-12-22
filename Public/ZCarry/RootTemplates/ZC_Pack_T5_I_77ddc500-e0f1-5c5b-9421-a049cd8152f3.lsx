@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="309" lslib_meta="v1,bswap_guids" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="6c484012-0958-59e3-9d30-1dff1590495f" version="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="9e65d294-6449-5143-b21b-a4c433ed7197" version="1" />
+					<attribute id="Icon" type="FixedString" value="Item_ZCarry_T5-I" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="77ddc500-e0f1-5c5b-9421-a049cd8152f3" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T5_I" />
+					<attribute id="ParentTemplateId" type="FixedString" value="c9e45e5a-f089-480b-ab3a-7f5f76dccc3b" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="de76c98f-f1af-fbb2-fdc0-ff122f04c99a" />
+					<attribute id="Scale" type="float" value="0,5" />
+					<attribute id="Stats" type="FixedString" value="OBJ_ZC_Pack_T5_I" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="VisualTemplate" type="FixedString" value="0183115f-0636-57bd-b35f-4d66ccfecb6c" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209032" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

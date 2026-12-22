@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="500" lslib_meta="v1,bswap_guids" />
+	<region id="TextureBank">
+		<node id="TextureBank">
+			<children>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="d1b5be17-3e19-5783-b797-6fce08352b66" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T1_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T1_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T1_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="f0052136-2d74-5203-8a75-f56d818528a7" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T1_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T1_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T1_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="64" />
+					<attribute id="ID" type="FixedString" value="1c6db837-5cf2-5c09-8734-ea65b66fa4de" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Flat_NM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Flat_NM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Flat_NM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="64" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="64" />
+					<attribute id="ID" type="FixedString" value="009eaa21-8d00-5ee8-85f4-86f703a605e6" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Black_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Black_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Black_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="64" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="5632d82c-0cb5-5ff0-96c4-a5ef24e35bdc" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T2_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T2_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T2_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="f58283bd-6e54-57ea-8806-c74fe5dab176" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T2_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T2_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T2_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="d43fe529-aeec-5e15-9d89-b335677488b2" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T3_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T3_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T3_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="68d5ca56-1813-55a5-85a9-32a0d9faf08b" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T3_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T3_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T3_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="d135698d-7240-5f1c-af51-39d1b2e84756" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T4_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T4_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T4_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="c4321611-0190-5ac0-8046-51ff99464ba9" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T4_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T4_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T4_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="a04e7a17-af79-57d7-b4c1-d94a2f5635f3" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T5_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T5_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T5_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="facff3ad-1ccf-5d98-a7b6-64d0e996e6fd" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T5_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T5_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T5_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="9f92be2d-4dd6-58c6-a60e-cc8cf0db1c66" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T3_I_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T3_I_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T3_I_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="efca6d52-7022-5d56-910f-19e45ccdb814" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T3_I_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T3_I_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T3_I_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="286e0d8f-20db-5dfd-bcb8-1378bc1dcd62" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T4_I_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T4_I_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T4_I_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="272ae54a-ff39-5b94-8ede-974869d2c8c0" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T4_I_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T4_I_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T4_I_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="c11d4971-bd44-55ff-a616-fea76003908e" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T5_I_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T5_I_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T5_I_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="1024" />
+					<attribute id="ID" type="FixedString" value="df553fe3-420a-5928-b395-ef21e378797f" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Pack_T5_I_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Pack_T5_I_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Pack_T5_I_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="1024" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="38d736fd-96d4-5932-b5f0-0a8e3d0a80a3" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Murky_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Murky_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Murky_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="25db1026-ef43-5e3e-953a-9cb2cde1a6fb" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Murky_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Murky_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Murky_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="df53fb04-f0b8-5b58-b313-1516989ad7de" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Murky_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Murky_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Murky_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="2c75ceb2-aaf4-554d-aad0-fb0e45d02b07" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Dense_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Dense_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Dense_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="dcd87a71-c2a2-5eb9-b5ee-a456e83784c7" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Dense_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Dense_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Dense_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="7456957c-c6b3-5f4a-a3ed-fd8b9ddcb17f" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Dense_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Dense_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Dense_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="6cdfb854-2397-5a66-9252-f967bc84f1c3" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Spider_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Spider_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Spider_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="e17b6fa6-5745-5ab3-a0d7-092cf6cdcf5a" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Spider_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Spider_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Spider_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="a9e90322-f400-50c1-a4a8-3ae99159751f" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Spider_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Spider_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Spider_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="e4613a06-a98f-51d6-b5a3-da4cd5c6142a" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Grym_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Grym_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Grym_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="1d64b9e1-7575-557c-b207-c25f7644ba3e" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Grym_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Grym_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Grym_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="0d542b3d-3937-505b-8535-60e7aa60e5a2" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Grym_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Grym_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Grym_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="2b89207f-58dd-5bd9-9dfe-bc9276181f1d" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Ketheric_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Ketheric_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Ketheric_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="928dd5a0-74ee-5837-82fc-6579fe7473f4" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Ketheric_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Ketheric_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Ketheric_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="5529bacd-2418-511a-9755-ceb67d5c6a0b" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Ketheric_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Ketheric_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Ketheric_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="b7e06c80-5f29-5f53-97e9-9e15e0ec9c3f" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Raphael_BM" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Raphael_BM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Raphael_BM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="b3b60c95-00c5-5719-9bb4-58e689f62b53" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Raphael_PM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Raphael_PM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Raphael_PM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+				<node id="Resource">
+					<attribute id="Depth" type="int64" value="1" />
+					<attribute id="Height" type="int64" value="128" />
+					<attribute id="ID" type="FixedString" value="224aa146-9c41-51d9-9df5-aa12b4dd3549" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="ZC_Essence_Raphael_GM" />
+					<attribute id="SRGB" type="bool" value="False" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/ZCarry/Assets/Textures/ZC_Essence_Raphael_GM.DDS" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="ZC_Essence_Raphael_GM" />
+					<attribute id="Type" type="int64" value="1" />
+					<attribute id="Width" type="int64" value="128" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

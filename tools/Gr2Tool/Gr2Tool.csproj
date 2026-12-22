@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AssemblyName>Gr2Tool</AssemblyName>
+    <RootNamespace>Gr2Tool</RootNamespace>
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LSLib"><HintPath>lib\LSLib.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="LSLibNative"><HintPath>lib\LSLibNative.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="OpenTK.Mathematics"><HintPath>lib\OpenTK.Mathematics.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="SharpGLTF.Core"><HintPath>lib\SharpGLTF.Core.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="SharpGLTF.Runtime"><HintPath>lib\SharpGLTF.Runtime.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="SharpGLTF.Toolkit"><HintPath>lib\SharpGLTF.Toolkit.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>lib\Newtonsoft.Json.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.IO.Hashing"><HintPath>lib\System.IO.Hashing.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.IO.Pipelines"><HintPath>lib\System.IO.Pipelines.dll</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="lib\granny2.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
