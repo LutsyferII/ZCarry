@@ -53,3 +53,53 @@ Dark-fantasy painterly cover art in the style of Baldur's Gate 3 key art: five a
 - Не просить модель нарисовать надпись «ZCarry» — почти всегда выходит мусор; заголовок накладывается в редакторе.
 - Не упоминать конкретных персонажей BG3 (Карлах, Этель) — модели либо отрисуют неузнаваемое, либо испортят композицию; в промптах достаточно намёков на материалы (адское железо, волос, кость, чешуя, облачный великан).
 - Не делать фон перегруженным: на обложке в маленьком размере читаются только 3–5 крупных предметов и цветовой контраст «тёплый/холодный».
+
+---
+
+## E. i2i по референс-листу предметов (4×4 сетка)
+
+Референс: контактный лист 1024×1024, 4 колонки × 4 ряда, серый фон, две пустые чёрные клетки (ряд 3 и 4, колонка 4). Что на листе:
+
+- ряд 1: T1 латаный мешок с верёвочной лямкой · T2 мешок с фиолетовым кристаллом в горловине · T3 костяной рюкзак с перьями и светлым флаконом · T4 синий чешуйчатый рюкзак с рогом, оранжевым глазом-камнем и фиолетовыми клыками;
+- ряд 2: Мутная капля (светло-серая) · Плотная капля (тёмно-янтарная) · T3-I тёмный костяной рюкзак с флаконом · T5 чёрный окованный железом вьюк с большим оранжевым глазом, костяными рёбрами и цепью;
+- ряд 3: Капля яда матриарха (зелёная) · Капля мифрильной крови (золотая, расплавленная) · T4-I тёмный рюкзак с круглым медальоном-глазом (зелёный) · пустая клетка;
+- ряд 4: Капля миркулитовой скверны (фиолетовая с тёмным сердцем) · Капля адского пламени (красно-оранжевая) · T5-I тёмный шипастый рюкзак с зелёным глазом и тлеющими трещинами · пустая клетка.
+
+Главное при i2i: модель любит тащить в результат саму сетку. Поэтому в промпте явно запрещаем сетку/плитку/серый фон и перечисляем предметы по описанию, а референс подаём как «design reference».
+
+### E1. Основная обложка 16:9 (i2i / image-reference)
+
+```
+Using the attached item sheet as the exact design reference, transform it into a single cinematic cover illustration — one real scene, not a grid, not a collage. Keep every item's design, silhouette, materials, colors and glowing details from the reference sheet exactly: the four regular backpacks (patched burlap sack with a rope strap; burlap sack topped with a purple crystal cluster; bone-ribbed khaki haversack with dark feathers and a pale glowing vial; blue dragon-scale backpack with a horn, an orange glowing eye-gem and small purple fangs), the large black iron-bound titan pack with a big orange eye, bone ribs and a chain (T5), the three dark infernal iron packs (blackened bone-and-iron pack with a pale vial; obsidian pack with a round medallion holding a green glowing eye; spiky iron pack with a green eye and glowing ember cracks), and the six glossy teardrop essences (pale silver-grey, dark amber, green venom, molten gold, violet with a dark heart, fiery red-orange). Arrange them on a massive rough wooden table in a torch-lit stone cellar, three-quarter low angle: the five regular backpacks stand in a rising line from smallest to largest (T1 → T5) across the table, while the three infernal packs rise behind them like a dark branching arc, wreathed in embers and red-orange glow. The six essence drops float in the air around the packs like luminous glass droplets with soft bokeh. A huge translucent golden arcane balance scale looms faintly in the shadows behind the table, its runes rising like stairs. Warm torchlight from the left, cool blue-violet magical light from the right, drifting dust and embers, soft contact shadows and reflections on the wood, shallow depth of field, rich saturated colors, painterly Baldur's Gate 3 key-art style, crisp product-like detail on every item, empty dark space in the upper third for a title overlay. Do not reproduce the sheet layout: no grid, no tiles, no grey background, no black cells, no labels, no text, no watermark.
+```
+
+**Negative prompt:**
+
+```
+grid, contact sheet, sprite sheet, collage, panels, rows and columns, grey backdrop, black empty cells, labels, captions, text, letters, watermark, signature, logo, UI, lowres, blurry, deformed items, melted straps, flat lighting, cartoon, anime, plastic 3d render
+```
+
+### E2. Вариант для моделей-редакторов (Flux Kontext, GPT-image, Gemini image): коротко и по делу
+
+```
+Turn this item reference sheet into one cinematic 16:9 cover illustration of a dark-fantasy scene. Use the items from the sheet as the exact designs: the four regular backpacks (patched burlap sack, sack with purple crystal, bone-ribbed pack with a pale vial, blue dragon-scale pack with an orange eye-gem) and the large iron-bound pack with the big orange eye stand in a rising row on a heavy wooden table in a torch-lit stone cellar; the three dark infernal iron packs rise behind them in embers and red glow; the six glossy teardrop essences (silver-grey, dark amber, green venom, molten gold, violet with a dark heart, fiery red-orange) float around them like glowing droplets; a faint golden arcane balance scale hangs in the background; warm torchlight from the left, cool blue-violet light from the right; painterly Baldur's Gate 3 key art, crisp detail, empty dark area at the top for a title. Do not keep the grid, the grey background, the empty black cells or any labels.
+```
+
+### E3. Альтернативная композиция: «герой и вьюк» (i2i)
+
+```
+Using the attached item sheet as the exact design reference, create a single cinematic dark-fantasy illustration (16:9), not a grid. A lone adventurer in worn leather armor and a travel cloak, seen from behind and slightly to the side, stands on a torch-lit cobblestone street at dusk carrying the large black iron-bound titan pack with the big orange eye from the reference sheet, its chains and bone ribs clinking. The three dark infernal iron packs from the sheet rise in a tight ember-lit arc behind the hero like a shadow, while the five regular backpacks (patched burlap sack, purple-crystal sack, bone-ribbed pack with a pale vial, blue dragon-scale pack with an orange eye-gem, and the titan pack itself) are laid out on a wooden handcart beside them, smallest to largest. The six glossy teardrop essences from the sheet (pale silver-grey, dark amber, green venom, molten gold, violet with a dark heart, fiery red-orange) orbit the hero like fireflies with soft bokeh. A faint golden arcane balance scale glows in the twilight sky. Painterly Baldur's Gate 3 key-art style, rich saturated colors, rim light, drifting embers, shallow depth of field, empty dark space at the top for a title. No grid, no tiles, no grey background, no text, no logos, no watermarks.
+```
+
+### E4. Квадратная иконка/карточка (i2i, кроп)
+
+```
+Using the attached item sheet as the exact design reference, create a single square dark-fantasy card illustration (1:1), not a grid: a close-up hero shot of the large black iron-bound titan pack with the big orange glowing eye, bone ribs and chain from the reference, standing on a rough wooden table in a torch-lit stone cellar, with the blue dragon-scale pack and the spiky ember-lit infernal pack slightly behind it in soft focus. Six glowing teardrop essences (pale silver-grey, dark amber, green venom, molten gold, violet with a dark heart, fiery red-orange) float around it. Warm torchlight from the left, cool blue-violet light from the right, painterly Baldur's Gate 3 key art, crisp detail, dark background with room at the top for a title. No grid, no tiles, no grey background, no labels, no text, no watermark.
+```
+
+### Настройки i2i
+
+- **SDXL / SD1.5 / Flux (img2img):** strength (denoise) **0.60–0.75** при 16:9. Ниже 0.5 — сетка и серый фон останутся; выше 0.8 — потеряются детали предметов. CFG 5–7, 30–40 шагов. Референс квадратный: генерируйте сразу в 1344×768 (или 1280×720) и следите, чтобы пропорции не сплющили предметы.
+- **IP-Adapter / reference-only / style+object reference (Flux Redux, Midjourney `--sref`/`--cref`/`--oref`):** вес 0.7–0.9, референс — как object/style reference, промпт — сцена из E1. Для моделей с «одной картинкой-референсом» этого достаточно; сетка в результат почти не попадает.
+- **Если сетка упорно сохраняется:** сделайте промежуточный коллаж — вырежьте предметы из листа и разложите их в нужной композиции на тёмном фоне в любом редакторе, затем прогоните этот коллаж через img2img на strength **0.45–0.6**. Модель перерисует свет, фон и материалы, сохранив расстановку и узнаваемость.
+- **Не перечисляйте в промпте «4×4», «grid», «sheet» без запрета:** любое упоминание сетки без «not a grid / no grid» тянет результат к контактному листу.
